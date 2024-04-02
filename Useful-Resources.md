@@ -1,5 +1,6 @@
-### PSUtil GitHub page
-https://github.com/giampaolo/psutil
+### Project dependencies
+- [FastAPI](https://fastapi.tiangolo.com/)
+- [PSUtil](https://github.com/giampaolo/psutil)
 
 ### Home Assistant RESTful Sensor
 https://www.home-assistant.io/integrations/sensor.rest/
