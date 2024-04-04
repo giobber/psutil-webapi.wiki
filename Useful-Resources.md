@@ -2,11 +2,9 @@
 - [FastAPI](https://fastapi.tiangolo.com/)
 - [PSUtil](https://github.com/giampaolo/psutil)
 
-### Home Assistant RESTful Sensor
-https://www.home-assistant.io/integrations/sensor.rest/
-
-### Home Assistant | How to create a custom integration
-https://developers.home-assistant.io/docs/creating_component_index/
+### Home Assistant
+- [RESTful Sensor](https://www.home-assistant.io/integrations/sensor.rest/)
+- [How to create a custom integration](https://developers.home-assistant.io/docs/creating_component_index/)
 
 ### Nginx, Certbot, Uvicorn
 - [How To Install Nginx on Ubuntu 22.04](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-22-04)
